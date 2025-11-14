@@ -1,0 +1,52 @@
+Person
+| Last name | First name | Nickname             |
+| --------- | ---------- | -------------------- |
+| Johnson   | Elizabeth  | Liz / Lizzy / Beth   |
+| Smith     | Jennifer   | Jen / Jenny          |
+| Davis     | Emily      | Em                   |
+| Brown     | Sarah      | Sare / Sally         |
+| Taylor    | Katherine  | Kate / Katie / Kathy |
+| Anderson  | Rebecca    | Becca / Becky        |
+| Wilson    | Jessica    | Jess / Jessie        |
+| Thomas    | Samantha   | Sam                  |
+| Miller    | Olivia     | Liv / Livi           |
+| Moore     | Christina  | Chris / Tina         |
+
+| Last name | First name | Nickname             |
+| --------- | ---------- | -------------------- |
+| Johnson   | Elizabeth  | Liz / Lizzy / Beth   |
+| Smith     | Jennifer   | Jen / Jenny          |
+| Davis     | Emily      | Em                   |
+| Brown     | Sarah      | Sare / Sally         |
+| Taylor    | Katherine  | Kate / Katie / Kathy |
+| Anderson  | Rebecca    | Becca / Becky        |
+| Wilson    | Jessica    | Jess / Jessie        |
+| Thomas    | Samantha   | Sam                  |
+| Miller    | Olivia     | Liv / Livi           |
+| Moore     | Christina  | Chris / Tina         |
+Password: Nickname 123  ex)liz123
+
+Product
+| ID | Product Name                | Price ($) |
+| -- | --------------------------- | --------: |
+| 1  | Fresh Chicken Breast (500g) |      6.50 |
+| 2  | Ground Beef (1kg)           |      9.80 |
+| 3  | Salmon Fillet (300g)        |      8.90 |
+| 4  | Pork Belly (500g)           |      7.40 |
+| 5  | Whole Milk (1L)             |      2.20 |
+| 6  | Low-fat Yogurt (200g)       |      1.60 |
+| 7  | Cheddar Cheese (250g)       |      3.80 |
+| 8  | Fresh Eggs (10pcs)          |      3.20 |
+| 9  | Butter (200g)               |      2.90 |
+| 10 | Broccoli (1pc)              |      1.80 |
+| 11 | Carrots (500g)              |      1.20 |
+| 12 | Potatoes (1kg)              |      2.10 |
+| 13 | Onions (1kg)                |      1.90 |
+| 14 | Fresh Tomatoes (500g)       |      2.40 |
+| 15 | Rice (2kg Bag)              |      5.60 |
+| 16 | Olive Oil (500ml)           |      6.80 |
+| 17 | Soy Sauce (1L)              |      3.40 |
+| 18 | Bread Loaf (White, 400g)    |      2.50 |
+| 19 | Instant Noodles (5-pack)    |      4.20 |
+| 20 | Mineral Water (1.5L × 6)    |      5.00 |
+
